@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Website Sosial</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f0f8f0; color: #333; }
+        header { background-color: #4CAF50; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        .content { padding: 20px; max-width: 600px; margin: 0 auto; }
+        form { margin-bottom: 20px; }
+        input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #4CAF50; border-radius: 5px; }
+        button { background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer; }
+        .contact-info { margin-top: 20px; background-color: #e8f5e8; padding: 15px; border-radius: 5px; }
+        footer { background-color: #4CAF50; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+    </style>
+    <script>
+        function validateForm() {
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            if (name === '' || email === '' || message === '') {
+                alert('Semua field harus diisi!');
+                return false;
+            }
+            if (!email.includes('@')) {
+                alert('Email tidak valid!');
+                return false;
+            }
+            alert('Pesan Anda telah dikirim! Terima kasih atas dukungan untuk isu sosial.');
+            // Di dunia nyata, kirim data ke server (misalnya via AJAX atau backend).
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Hubungi Kami</h1>
+        <p>Apakah Anda ingin berkontribusi pada kampanye sosial, berbagi ide, atau bergabung dengan komunitas? Hubungi kami!</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="issues.html">Issues</a>
+        <a href="community.html">Community</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="content">
+        <h2>Kirim Pesan</h2>
+        <p>Kami terbuka untuk kolaborasi dalam isu sosial seperti lingkungan, pendidikan, dan kesetaraan. Berikan saran atau dukungan Anda!</p>
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+            <input type="email" id="email" name="email" placeholder="Email Anda" required>
+            <textarea id="message" name="message" placeholder="Pesan Anda (misalnya: Saya ingin bergabung dalam kampanye pendidikan)" rows="5" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+        <div class="contact-info">
+            <h3>Informasi Kontak Lainnya</h3>
+            <p><strong>Email:</strong> info@websitesosial.com</p>
+            <p><strong>Telepon:</strong> 0812-3456-7890</p>
+            <p><strong>Alamat:</strong> Jl. Sosial No. 123, Jakarta, Indonesia</p>
+            <p><strong>Media Sosial:</strong> Ikuti kami di <a href="#" style="color: #4CAF50;">@WebsiteSosial</a> untuk update kampanye sosial.</p>
+            <p>Kami menjawab pesan dalam 1-2 hari kerja. Mari bersama wujudkan perubahan sosial!</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2023 Website Sosial. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - Website Sosial</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f0f8f0; color: #333; }
+        header { background-color: #4CAF50; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        .content { padding: 20px; max-width: 800px; margin: 0 auto; }
+        .post { margin-bottom: 20px; padding: 10px; border: 1px solid #4CAF50; border-radius: 5px; background-color: #e8f5e8; }
+        button { background-color: #4CAF50; color: white; border: none; padding: 5px 10px; cursor: pointer; margin-right: 10px; }
+        .share-form { margin-top: 20px; padding: 10px; border: 1px solid #4CAF50; border-radius: 5px; }
+        textarea { width: 100%; padding: 10px; margin: 10px 0; }
+        footer { background-color: #4CAF50; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+    </style>
+    <script>
+        function likePost(id) {
+            alert('Anda menyukai postingan ' + id + '!');
+        }
+        function shareStory() {
+            const story = document.getElementById('story').value;
+            if (story.trim() !== '') {
+                alert('Cerita Anda telah dibagikan: ' + story);
+                document.getElementById('story').value = '';
+            } else {
+                alert('Tolong tulis cerita Anda terlebih dahulu.');
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Komunitas Kami</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="issues.html">Issues</a>
+        <a href="community.html">Community</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="content">
+        <h2>Berbagi Cerita dan Pengalaman</h2>
+        <div class="post">
+            <p><strong>User1:</strong> Saya baru saja bergabung dalam kampanye penanaman pohon di desa saya. Mari ikut! #Lingkungan</p>
+            <button onclick="likePost(1)">Like</button>
+        </div>
+        <div class="post">
+            <p><strong>User2:</strong> Pendidikan gratis untuk anak-anak di daerah terpencil adalah impian saya. Siapa yang mau bergabung dalam program mentoring?</p>
+            <button onclick="likePost(2)">Like</button>
+        </div>
+        <div class="post">
+            <p><strong>User3:</strong> Hari ini saya membantu distribusi makanan untuk keluarga miskin. Kesejahteraan sosial dimulai dari aksi kecil!</p>
+            <button onclick="likePost(3)">Like</button>
+        </div>
+        <div class="share-form">
+            <h3>Bagikan Cerita Anda</h3>
+            <textarea id="story" placeholder="Tulis cerita atau pengalaman sosial Anda di sini..." rows="4"></textarea>
+            <button onclick="shareStory()">Bagikan</button>
+        </div>
+        <p>Ikuti kami di media sosial: <a href="#" style="color: #4CAF50;">@WebsiteSosial</a> untuk update kampanye!</p>
+    </div>
+    <footer>
+        <p>&copy; 2023 Website Sosial. Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
